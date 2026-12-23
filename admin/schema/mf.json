@@ -49,8 +49,6 @@
           "itemSchema": [
             { "path": "id",         "type": "text",      "label": "ID slug" },
             { "path": "kind",       "type": "text",      "label": "Tipo (video|image)" },
-            { "path": "videoUrl",   "type": "text",      "label": "Video URL" },
-            { "path": "videoTitle", "type": "text",      "label": "Video title" },
             { "path": "posterImg",  "type": "imageSrc",  "label": "Imagen poster/fallback" },
             { "path": "posterAlt",  "type": "text",      "label": "Alt imagen" },
             { "path": "logoImg",    "type": "imageSrc",  "label": "Logo overlay (opcional)" },

@@ -189,32 +189,13 @@ body {
 }
 
 /* Video Vimeo — fondo 16:9 cover */
-.mf-slide-bg.video-bg iframe {
+.mf-slide-video {
   position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 177.78vh;
-  height: 56.25vw;
-  min-width: 100%;
-  min-height: 100%;
-  transform: translate(-50%, -50%);
-  pointer-events: none;
-  border: none;
-}
-
-.mf-slide-bg.video-bg .mf-mobile-video { display: none; }
-
-@media (max-width: 768px) {
-  .mf-slide-bg.video-bg iframe { display: none; }
-  .mf-slide-bg.video-bg .mf-mobile-video {
-    display: block;
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-  }
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
 }
 
 .mf-slide-overlay {
@@ -228,6 +209,9 @@ body {
   );
   z-index: 1;
 }
+
+/* la placa del video es clara: más velo para que se lea el texto */
+.mf-slide-bg.video-bg + .mf-slide-overlay { background-color: rgba(26,25,23,0.25); }
 
 .mf-slide-content {
   position: relative;

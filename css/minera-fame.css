@@ -669,6 +669,19 @@ body {
   .mf-hero-scroll-hint { display: none; }
 }
 
+.mf-empresa-video {
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+.mf-empresa-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  background: #000;
+  border-radius: var(--r-lg);
+}
+
 /* ─── DIFERENCIALES ──────────────────────────────────────────────────────── */
 .mf-differentials {
   border-top: 1px solid var(--c-line);
